@@ -1,5 +1,6 @@
 ### Replication & Recovery
 * Reduce the number of WAL flush in standby
+* Merge recovery.conf into postgresql.conf
 
 ### Performance
 * Compression of FPW
