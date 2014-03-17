@@ -1,3 +1,4 @@
+## TODO
 ### Replication & Recovery
 * Reduce the number of WAL flush in standby
 
@@ -12,6 +13,10 @@
 * Support --slot option in pg_basebackup
 
 ### Miscellaneous
-* pg_export_snapshot on standby
-  - This is an infrastructure for parallel pg_dump on standby
-* Allow pg_resetxlog to reset backup start / end location in pg_control
+* pg_export_snapshot and parallel pg_dump on standby
+* Allow pg_resetxlog to reset backup start/end location in pg_control
+
+### Bug fix
+* Walsender should check a write location when standby always returns an invalid flush location
+
+## DONE
