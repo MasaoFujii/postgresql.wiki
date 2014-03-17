@@ -11,6 +11,7 @@
 
 ### Client
 * Support --slot option in pg_basebackup
+* Incremental backup in pg_basebackup
 
 ### Miscellaneous
 * pg_export_snapshot and parallel pg_dump on standby
