@@ -1,4 +1,3 @@
-## TODO
 ### Replication & Recovery
 * Reduce the number of WAL flush in standby
 
@@ -18,5 +17,3 @@
 
 ### Bug fix
 * Walsender should check a write location when standby always returns an invalid flush location
-
-## DONE
