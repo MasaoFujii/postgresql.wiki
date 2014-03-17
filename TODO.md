@@ -18,3 +18,4 @@
 
 ### Bug fix
 * Walsender should check a write location when standby always returns an invalid flush location
+* Make pg_basebackup skip unnecessary files
