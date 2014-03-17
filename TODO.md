@@ -1,3 +1,5 @@
+* auto-gen TOC:
+{:toc}
 ### Replication & Recovery
 * Reduce the number of WAL flush in standby
 
