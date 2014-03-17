@@ -1,0 +1,17 @@
+### Replication & Recovery
+* Reduce the number of WAL flush in standby
+
+### Performance
+* Compression of FPW
+* Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
+
+### Monitoring
+* pg_stat_walwriter
+
+### Client
+* Support --slot option in pg_basebackup
+
+### Miscellaneous
+* pg_export_snapshot on standby
+  - This is an infrastructure for parallel pg_dump on standby
+* Allow pg_resetxlog to reset backup start / end location in pg_control
