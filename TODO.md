@@ -14,7 +14,7 @@
 * [Support --slot option in pg_basebackup](http://www.postgresql.org/message-id/CAHGQGwHDTLxKBBfd79vkQG711v35G5gTwYR87h5M5sv-ZJJRRw@mail.gmail.com)
 
 ### Miscellaneous
-* pg_export_snapshot and parallel pg_dump on standby
+* [pg_export_snapshot and parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 
 ### Bug fix
 * Walsender should check a write location when standby always returns an invalid flush location
