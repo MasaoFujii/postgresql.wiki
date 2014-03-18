@@ -15,7 +15,6 @@
 
 ### Miscellaneous
 * pg_export_snapshot and parallel pg_dump on standby
-* Allow pg_resetxlog to reset backup start/end location in pg_control
 
 ### Bug fix
 * Walsender should check a write location when standby always returns an invalid flush location
