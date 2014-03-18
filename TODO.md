@@ -11,7 +11,7 @@
 
 ### Client
 * Support --slot option in pg_basebackup
-* Incremental backup in pg_basebackup
+* [Incremental backup in pg_basebackup](http://www.postgresql.org/message-id/CAHGQGwHDTLxKBBfd79vkQG711v35G5gTwYR87h5M5sv-ZJJRRw@mail.gmail.com)
 
 ### Miscellaneous
 * pg_export_snapshot and parallel pg_dump on standby
