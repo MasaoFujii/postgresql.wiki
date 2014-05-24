@@ -4,6 +4,7 @@
 * pg_xlog_replay_resume_until()
 * Synchronous pg_receivexlog
 * Allow multiple synchronous standbys
+* pg_receivexlog should receive also timeline history files
 
 ### Performance
 * Compression of FPW
