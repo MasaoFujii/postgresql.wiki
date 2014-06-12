@@ -18,6 +18,11 @@
 
 ### Miscellaneous
 * [pg_export_snapshot and parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
+* Allow pg_basebackup to back up large file
+
+### Security
+* log_disconnections should not be configurable at establish of connection
+* replication commands also need to be logged when log_statement is set to all
 
 ### Bug fix
 * Walsender should check a write location when standby always returns an invalid flush location
