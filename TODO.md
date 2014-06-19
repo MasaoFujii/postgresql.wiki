@@ -8,6 +8,7 @@
 ### Performance
 * Compression of FPW
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
+* Improve pg_prewarm with prefetch option by increasing the read size
 
 ### Monitoring
 * pg_stat_walwriter
@@ -23,6 +24,10 @@
 ### Security
 * log_disconnections should not be configurable at establish of connection
 * replication commands also need to be logged when log_statement is set to all
+
+### Oracle-compatible
+* ON_ERROR_ROLLBACK on JDBC driver
+* fork orafce project
 
 ### Bug fix
 * Walsender should check a write location when standby always returns an invalid flush location
