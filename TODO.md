@@ -20,6 +20,7 @@
 ### Miscellaneous
 * [pg_export_snapshot and parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 * Allow pg_basebackup to back up large file
+* VACUUM ALL ON SCHEMA
 
 ### Security
 * log_disconnections should not be configurable at establish of connection
@@ -27,7 +28,6 @@
 
 ### Oracle-compatible
 * ON_ERROR_ROLLBACK on JDBC driver
-* fork orafce project
 
 ### Bug fix
 * Walsender should check a write location when standby always returns an invalid flush location
