@@ -12,6 +12,7 @@
 
 ### Monitoring
 * pg_stat_walwriter
+* Expose the time to request lock in pg_locks
 
 ### Client
 * Incremental backup in pg_basebackup
