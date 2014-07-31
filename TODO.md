@@ -4,11 +4,13 @@
 * pg_xlog_replay_resume_until()
 * Synchronous pg_receivexlog
 * Allow multiple synchronous standbys
+* Parallel recovery
 
 ### Performance
 * Compression of FPW
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
 * Improve pg_prewarm with prefetch option by increasing the read size
+* Improve performance of one TX with many updates
 
 ### Monitoring
 * pg_stat_walwriter
