@@ -26,6 +26,8 @@
 * Allow pg_basebackup to back up large file
 * VACUUM ALL ON SCHEMA
 * reindexdb --concurrent, CREATE INDEX CONCURRENTLY + DROP INDEX CONCURRENTLY + ALTER INDEX RENAME
+* Allow us to specify "million" and "billion" as the unit in GUC setting value
+  * Or something like "1,000,000" should be allowed as the setting value
 
 ### Security
 * log_disconnections should not be configurable at establish of connection
