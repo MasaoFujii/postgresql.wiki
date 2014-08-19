@@ -35,6 +35,7 @@
 
 ### Oracle-compatible
 * ON_ERROR_ROLLBACK on JDBC driver
+* Something like JA16SJISTILDE
 
 ### Bug fix
 * Walsender should check a write location when standby always returns an invalid flush location
