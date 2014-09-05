@@ -29,9 +29,10 @@
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
   * Or something like "1,000,000" should be allowed as the setting value
 
-### Security
-* log_disconnections should not be configurable at establish of connection
-* replication commands also need to be logged when log_statement is set to all
+### Security & Audit
+* Per-table audit
+* Audit of replication commands
+* Non-superuser should not change log_disconnections
 
 ### Oracle-compatible
 * ON_ERROR_ROLLBACK on JDBC driver
