@@ -18,14 +18,14 @@
 
 ### Client
 * Incremental backup in pg_basebackup
+* Allow pg_basebackup to back up large file
+* [Parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 * Allow users to specify the schema to restore to in pg_dump or pg_restore
 * \watch vs. \timing
+* reindexdb --concurrent, CREATE INDEX CONCURRENTLY + DROP INDEX CONCURRENTLY + ALTER INDEX RENAME
 
 ### Miscellaneous
-* [pg_export_snapshot and parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
-* Allow pg_basebackup to back up large file
 * VACUUM ALL ON SCHEMA
-* reindexdb --concurrent, CREATE INDEX CONCURRENTLY + DROP INDEX CONCURRENTLY + ALTER INDEX RENAME
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
   * Or something like "1,000,000" should be allowed as the setting value
 
