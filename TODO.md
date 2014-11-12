@@ -21,7 +21,6 @@
 * Allow pg_basebackup to back up large file
 * [Parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 * Allow users to specify the schema to restore to in pg_dump or pg_restore
-* \watch vs. \timing
 * reindexdb --concurrent, CREATE INDEX CONCURRENTLY + DROP INDEX CONCURRENTLY + ALTER INDEX RENAME
 
 ### Miscellaneous
@@ -31,13 +30,6 @@
 
 ### Security & Audit
 * Per-table audit
-* Audit of replication commands
-* Non-superuser should not change log_disconnections
 
 ### Oracle-compatible
 * ON_ERROR_ROLLBACK on JDBC driver
-* Something like JA16SJISTILDE
-
-### Bug fix
-* Walsender should check a write location when standby always returns an invalid flush location
-* Make pg_basebackup skip unnecessary files
