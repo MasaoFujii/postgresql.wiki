@@ -27,6 +27,7 @@
 * VACUUM ALL ON SCHEMA
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
   * Or something like "1,000,000" should be allowed as the setting value
+* Expose ginvacuumcleanup() so that we can use it to do manual cleanup of GIN pending list
 
 ### Security & Audit
 * Per-table audit
