@@ -2,7 +2,6 @@
 * Reduce the number of WAL flush in standby
 * Merge recovery.conf into postgresql.conf
 * pg_xlog_replay_resume_until()
-* Synchronous pg_receivexlog
 * Allow multiple synchronous standbys
 * Parallel recovery
 
