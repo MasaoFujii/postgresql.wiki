@@ -6,7 +6,6 @@
 * Parallel recovery
 
 ### Performance
-* Compression of FPW
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
 * Improve pg_prewarm with prefetch option by increasing the read size
 * Improve performance of one TX with many updates
@@ -23,7 +22,6 @@
 * reindexdb --concurrent, CREATE INDEX CONCURRENTLY + DROP INDEX CONCURRENTLY + ALTER INDEX RENAME
 
 ### Miscellaneous
-* VACUUM ALL ON SCHEMA
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
   * Or something like "1,000,000" should be allowed as the setting value
 * Expose ginvacuumcleanup() so that we can use it to do manual cleanup of GIN pending list
