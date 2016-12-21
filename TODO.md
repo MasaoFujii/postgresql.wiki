@@ -2,12 +2,10 @@
 * Reduce the number of WAL flush in standby
 * Merge recovery.conf into postgresql.conf
 * pg_xlog_replay_resume_until()
-* Quorum commit
 * Parallel recovery
 
 ### Performance
 * Alleviate ACCESS EXCLUSIVE lock related to NOTIFY
-* Improve pg_prewarm with prefetch option by increasing the read size
 * Improve performance of one TX with many updates
 
 ### Monitoring
@@ -18,9 +16,10 @@
 * Incremental backup in pg_basebackup
 * [Parallel pg_dump on standby](http://www.postgresql.org/message-id/CAHGQGwEtJCeHUB6KzaiJ6ndvx6EFsidTGnuLwJ1itwVH0EJTOA@mail.gmail.com)
 * Allow users to specify the schema to restore to in pg_dump or pg_restore
-* reindexdb --concurrent, CREATE INDEX CONCURRENTLY + DROP INDEX CONCURRENTLY + ALTER INDEX RENAME
 * pg_dumpall --encoding
-* COPY via \watch command
+
+### Maintenance
+* REINDEX CONCURRENTLY
 
 ### Miscellaneous
 * Allow us to specify "million" and "billion" as the unit in GUC setting value
@@ -28,6 +27,3 @@
 
 ### Security & Audit
 * Per-table audit
-
-### Oracle-compatible
-* ON_ERROR_ROLLBACK on JDBC driver
